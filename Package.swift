@@ -8,11 +8,11 @@ let package = Package(
         .library(name: "MSAdAdapter", targets: ["MSAdAdapterSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC.git", exact: "5.12.3"),
-        .package(url: "https://git.adxdata.com/meishu/MSMobAdSDK-SPM.git", exact: "2.7.28-release.0")
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC.git", exact: "5.12.4"),
+        .package(url: "https://git.adxdata.com/meishu/MSMobAdSDK-SPM.git", exact: "2.7.29-release.0")
     ],
     targets: [
-        .binaryTarget(name: "WindMillMSAdAdapter", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/9e33a9dd9cfc8224a54ed11a9a93bac2bb9bc359a302bcc3d294df2b974583c7/WindMillMSAdAdapter.xcframework.zip", checksum: "9e33a9dd9cfc8224a54ed11a9a93bac2bb9bc359a302bcc3d294df2b974583c7"),
+        .binaryTarget(name: "WindMillMSAdAdapter", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/78e086856ce4f29bf44397dcd0e950aaba0e4a77d5114cadc714d3753ddb53df/WindMillMSAdAdapter.xcframework.zip", checksum: "78e086856ce4f29bf44397dcd0e950aaba0e4a77d5114cadc714d3753ddb53df"),
         .target(name: "MSAdAdapterSupport", dependencies: [
             .target(name: "WindMillMSAdAdapter"),
             .product(name: "ToBidSDK", package: "windmillsdk-rc"),

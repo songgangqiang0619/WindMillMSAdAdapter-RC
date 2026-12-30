@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/9e33a9dd9cfc8224a54ed11a9a93bac2bb9bc359a302bcc3d294df2b974583c7/WindMillMSAdAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/78e086856ce4f29bf44397dcd0e950aaba0e4a77d5114cadc714d3753ddb53df/WindMillMSAdAdapter.xcframework.zip",
     "filename": "WindMillMSAdAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "1b4a4c53bdaa0ff5bea4f8d19be541f0f7ce73fb3fa4a6e02a203fe91dcb713a",
+      "Package.swift": "b31418b6a2df58adc41209f2217e16d1f974584a56f2ca8c55dec0aa0fb55ec5",
       "Sources/MSAdAdapterSupport/Support.swift": "2bf5d2212d36b2b026c9588ed986d3e925faacdecedc5c06363709c490e7cc37"
     },
     "product": "MSAdAdapter",
-    "repo": "WindMillMSAdAdapter-RC-spm",
-    "sha256": "9e33a9dd9cfc8224a54ed11a9a93bac2bb9bc359a302bcc3d294df2b974583c7",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillMSAdAdapter-RC-spm.git"
+    "repo": "WindMillMSAdAdapter-RC",
+    "sha256": "78e086856ce4f29bf44397dcd0e950aaba0e4a77d5114cadc714d3753ddb53df",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillMSAdAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }
